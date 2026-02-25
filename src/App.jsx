@@ -2,7 +2,7 @@
 function App() {
 
   return (
-<h1>Learning react with vite | Abhishek Patidar</h1>
+<h1>Learning react with vite || Abhishek Patidar</h1>
   );
 }
 
